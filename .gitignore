@@ -1,0 +1,6 @@
+captures/
+__pycache__/
+*.pyc
+.venv/
+.gradle/
+local.properties
