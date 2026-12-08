@@ -1,15 +1,16 @@
 # EM Scanner
 
-Passive electromagnetic observatory research, starting with a phone-only prototype. Long-term goals: 10 m observation volume (source dependent), full spherical coverage, active and passive sensing, calibrated measurement, event recording and localization when observable. These are goals, not demonstrated capabilities.
+Passive and active electromagnetic observatory research, starting with a phone-only prototype. Long-term goals: 10 m observation volume (source dependent), full spherical coverage, calibrated measurement, event recording and localization when observable. These are goals, not demonstrated capabilities.
 
 ## P1-Mobile
-
-Use Android's built-in three-axis magnetometer and eventually native sensor timestamps, accelerometer and gyro for motion rejection. Start with Termux + Termux:API to inventory sensors and record low-rate snapshots without root or hardware purchases. See [mobile instructions](mobile/README.md).
+Start with [mobile instructions](mobile/README.md) to inventory Android's magnetic sensors and record low-rate snapshots without root or hardware purchases. Then develop native acquisition with hardware-event timestamps, accelerometer and gyro for motion rejection.
 
 A phone cannot measure arbitrary RF waveforms, electrostatic fields, or natural cardiac/brain magnetic emissions at useful distances. A single magnetometer measures a vector at one point, not the bearing or distance of an unknown source. Wi-Fi/Bluetooth readings are protocol-specific metadata, not a broadband spectrum analyzer.
 
-## Roadmap
+## Original P0/P1 engineering reference
+The previous 20-file engineering package is preserved under [reference/p1](reference/p1/). Read [P0](reference/p1/docs/P0.md), [P1](reference/p1/docs/P1.md), [BOM](reference/p1/hardware/bom.csv), [interfaces](reference/p1/hardware/interfaces.md), and [qualification](reference/p1/docs/qualification.md). The reference contains historical synthetic test receipts, not physical measurements. Its historical publish.sh is not required and should not be run for this repository.
 
+## Roadmap
 - M0: sensor inventory and stationary baseline, controls for self-interference.
 - M1: native Android sensor logger with hardware-event timestamps and metadata.
 - M2: motion-aware analysis, PSD, detection and local recordings; benchmark false alarms and latency.
@@ -17,4 +18,4 @@ A phone cannot measure arbitrary RF waveforms, electrostatic fields, or natural 
 - P1: dedicated calibrated fluxgate, induction, electrometer, synchronized ADC and quiet power platform.
 - P2–P8: RF, localization, radar, atomic magnetometry, Rydberg sensors, integration, qualification.
 
-Status: phone hardware untested; earlier P0/P1 reference archive is separate until imported. No performance claims or license assigned. Do not publish personal recordings or location data.
+Status: phone hardware untested; no performance claims or license assigned. This repository is public; do not publish personal recordings or location data.

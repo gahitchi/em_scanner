@@ -1,0 +1,27 @@
+{
+  "synthetic": true,
+  "hardware_qualified": false,
+  "sample_rate_Hz": 1000,
+  "sample_count": 20000,
+  "baseline_m": 0.8,
+  "seed": 42,
+  "injected_event_start_s": 5.0,
+  "events": [
+    {
+      "start_sample": 5000,
+      "end_sample": 5100,
+      "alert_time_s": 5.02,
+      "peak": 7.148999409031234e-08
+    }
+  ],
+  "event_channel": "gradient_x_T_per_m",
+  "event_threshold": 2e-08,
+  "sha256": "deb8c3563af9a5c699d7437d4a92f3bd25a7b8e4460bd26c60b2e00a97b52b6e",
+  "ideal_electrode": {
+    "current_A": 5.563250277239352e-15,
+    "output_V_magnitude": 8.744134615887752e-06,
+    "resistor_current_asd": 1.2828614921338936e-15,
+    "equivalent_E_asd": 0.00023059568205701636
+  },
+  "ideal_coil_T_at_1uA": 3.596705142292852e-10
+}

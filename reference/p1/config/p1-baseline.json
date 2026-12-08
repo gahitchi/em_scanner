@@ -1,0 +1,17 @@
+{
+  "status": "proposed_not_hardware_verified",
+  "observation_radius_m": 10,
+  "magnetic_baseline_m": 0.8,
+  "fluxgate_range_T": 0.0001,
+  "fluxgate_noise_target_T_per_sqrtHz_at_10Hz": 1e-10,
+  "induction_noise_target_T_per_sqrtHz_at_10Hz": 1e-11,
+  "electric_noise_target_V_per_m_sqrtHz_at_10Hz": 0.001,
+  "candidate_adc_sample_rate_Hz": 256000,
+  "maximum_sync_error_s": 0.00001,
+  "qualifying_event_latency_s": 0.1,
+  "calibration_gain_error_max_fraction": 0.05,
+  "electrode_area_m2": 0.01,
+  "feedback_resistance_ohm": 10000000000,
+  "feedback_capacitance_F": 1e-11,
+  "hardware_calibration": null
+}

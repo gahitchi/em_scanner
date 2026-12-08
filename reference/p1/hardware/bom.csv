@@ -1,0 +1,15 @@
+item,quantity,candidate,status
+Triaxial fluxgate,2,Bartington Mag-13 matching ±100 µT low-noise,quote and exact variant required
+Induction magnetometer,1,LEMI-118,quote and transfer curve required
+Electrometer evaluation board,1,ADA4530-1R-EBZ-TIA,verify feedback population
+ADC evaluation kit,1,ADS127L18EVM-PDK,verify interface and host support
+LF analog conditioning,6,precision attenuator and differential drivers,design pending
+AC analog conditioning,2,induction and electrometer drivers,design pending
+Electrode,1,100 mm square copper and PTFE,prototype
+Feedback resistor,1,10 Gohm low leakage,qualified assembler
+Feedback capacitor,1,10 pF stable low leakage,qualified assembler
+Power domains,1,battery and low noise linear regulators,rail sizing pending
+Frame,1,nonmagnetic polymer or fibreglass,prototype
+Calibration coil pair,1,250 mm radius 100 turns each,design and metrology pending
+Electric calibration plates,1,low voltage adjustable gap,prototype
+Environmental sensors,1,temperature humidity vibration,selection pending
