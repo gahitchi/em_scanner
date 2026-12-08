@@ -19,3 +19,9 @@ The previous 20-file engineering package is preserved under [reference/p1](refer
 - P2–P8: RF, localization, radar, atomic magnetometry, Rydberg sensors, integration, qualification.
 
 Status: phone hardware untested; no performance claims or license assigned. This repository is public; do not publish personal recordings or location data.
+
+## Native Android prototype (M1)
+
+[Android app instructions](android/README.md) · [APK build runs](https://github.com/gahitchi/em_scanner/actions/workflows/android.yml)
+
+The native app eliminates the Google Play Termux:API dependency. It requests 100 Hz sensor events, displays magnetic magnitude/vector and observed rate, records timestamped magnetic and motion events, and exports CSV locally. Run `python mobile/native_analysis.py --self-test` or analyze an exported CSV with `python mobile/native_analysis.py path/to/capture.csv`. The app and analyzer require build/test verification; no phone measurement or physical qualification is claimed. Debug APKs may require uninstall/reinstall between CI runs due to signing key changes; export data first.
