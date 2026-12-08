@@ -30,3 +30,10 @@ Sources:
 - https://github.com/termux/termux-api
 - https://github.com/termux/termux-api-package/blob/master/scripts/termux-sensor.in
 - https://github.com/termux/termux-api/blob/master/app/src/main/java/com/termux/api/apis/SensorAPI.java
+
+## Google Play Termux fallback (2026-12-08)
+Observed on the first phone run: M0 synthetic self-test PASS, but termux-sensor -l reports "Termux:API is not yet available on Google Play". The CLI package alone does not supply the Android sensor service. Do not uninstall Termux or mix APK signing sources just to run M0; uninstalling can erase existing home and package data.
+
+Use [phyphox](https://play.google.com/store/apps/details?id=de.rwth_aachen.phyphox) independently of Termux. Open Raw Sensors > Magnetometer, record 60 seconds with the phone stationary and unplugged on a nonmagnetic surface, stop, and export CSV (comma separator, decimal point). Save the exported archive or CSV locally. Repeat with airplane mode and a known appliance on/off, without moving the phone. Keep records private; inspect archive contents for device metadata before sharing. The Termux JSON analyzer does not accept phyphox CSV; CSV ingestion and native Android acquisition are separate tasks. No physical magnetometer result has yet been reported.
+
+Alternative: back up and verify all Termux data before switching both Termux and Termux:API to the same F-Droid distribution. See https://github.com/termux-play-store/termux-apps/issues/29 and https://github.com/termux/termux-app#installation.
